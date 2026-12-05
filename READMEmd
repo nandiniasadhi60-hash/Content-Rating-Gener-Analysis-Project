@@ -1,0 +1,128 @@
+# Netflix Content Rating & Genre Analysis
+
+## Project Description
+
+This project analyzes Netflix content based on content ratings and genres using Python and Polars. It identifies the most common content ratings and popular genres available on Netflix. Matplotlib is used to create visual charts that help understand the distribution of movies and TV shows.
+
+## Project Objectives
+
+- Analyze Netflix content ratings.
+- Identify the most popular genres.
+- Calculate the number of titles in each rating category.
+- Find the top 10 most common genres.
+- Create visualizations using Matplotlib.
+- Understand Netflix content distribution.
+
+## Technologies Used
+
+- Python 3.11
+- Polars
+- Matplotlib
+- NumPy
+- VS Code
+
+## Project Folder Structure
+
+```text
+NetflixDataCleaning/
+│
+├── dataset/
+│   └── netflix_titles.csv
+│
+├── output/
+│   ├── netflix_cleaned.csv
+│   ├── rating_chart.png
+│   └── genre_chart.png
+│
+├── clean_data.py
+├── content_analysis.py
+├── trend_analysis.py
+├── country_analysis.py
+├── rating_genre_analysis.py
+│
+├── requirements.txt
+└── README.md
+```
+
+## Dataset
+
+The project uses the Netflix titles dataset.
+
+Dataset filename: `netflix_cleaned.csv`
+
+The dataset contains information such as:
+- Show ID
+- Title
+- Director
+- Cast
+- Country
+- Release Year
+- Rating
+- Duration
+- Listed In (Genres)
+
+## Analysis Performed
+
+### 1. Content Rating Analysis
+
+- Counts Netflix titles by content rating.
+- Identifies common ratings such as TV-MA, TV-14, PG-13 and R.
+- Generates a rating distribution chart.
+
+### 2. Genre Analysis
+
+- Analyzes Netflix genres.
+- Identifies the top 10 most common genres.
+- Counts the number of titles in each genre.
+- Generates a genre distribution chart.
+
+## Output Files
+
+The project generates the following charts:
+
+1. `rating_chart.png` – Displays the distribution of Netflix content ratings.
+2. `genre_chart.png` – Displays the top 10 most popular Netflix genres.
+
+## Installation
+
+Install the required Python libraries using:
+
+```bash
+pip install -r requirements.txt
+```
+
+## How to Run the Project
+
+Step 1: Open the project folder in VS Code.
+
+Step 2: Open the terminal.
+
+Step 3: Install the required libraries.
+
+```bash
+pip install -r requirements.txt
+```
+
+Step 4: Run the Python program.
+
+```bash
+python rating_genre_analysis.py
+```
+
+Step 5: Check the `output` folder for the generated charts.
+
+## Expected Results
+
+- Netflix content rating distribution.
+- Top 10 popular Netflix genres.
+- Rating and genre visualization charts.
+- Summary of content analysis.
+
+## Conclusion
+
+This project provides insights into Netflix content ratings and genre distribution. Using Polars and Matplotlib, it helps analyze and visualize Netflix data effectively.
+
+## Author
+Nandini Asadhi
+
+Netflix Data Cleaning & Analysis Project
